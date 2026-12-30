@@ -87,6 +87,9 @@
 <html lang="ko">
 <head>
 <style>
+<html lang="ko">
+<head>
+<style>
 #checklist-followup .after-onboarding-empty{height:108px;text-align:center;color:#9299a9;font-size:15px!important}
 #checklist,#checklist-followup{padding:24px 36px!important}
 #checklist-followup .panel-head h2{font-size:24px!important;font-weight:700!important;letter-spacing:-.03em!important;color:#27334f!important}
@@ -179,9 +182,9 @@ body{background:#f5f7ff}
 #checklist .checklist .subtask-list-actions,#checklist-followup .checklist .subtask-list-actions{margin-top:10px}
 #checklist .checklist .field,#checklist-followup .checklist .field{padding:8px!important}
 #checklist .checklist .status-field,#checklist-followup .checklist .status-field{padding:8px 12px!important}
-#checklist .checklist .row-check,#checklist-followup .checklist .row-check{appearance:none!important;opacity:1!important;pointer-events:none;position:relative;border:0.5pt solid #aab4c8;border-radius:4px;background:#fff}
-#checklist .checklist .row-check:checked,#checklist-followup .checklist .row-check:checked{background:#2f9b63;border-color:#2f9b63}
-#checklist .checklist .row-check:checked::after,#checklist-followup .checklist .row-check:checked::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:8px;margin:0;border:solid #fff;border-width:0 1.5px 1.5px 0;transform:translate(-50%,-60%) rotate(45deg)}
+#checklist .checklist .row-check,#checklist-followup .checklist .row-check{appearance:none!important;opacity:1!important;pointer-events:none;position:relative;border:0!important;border-radius:0;background:transparent!important}
+#checklist .checklist .row-check:checked,#checklist-followup .checklist .row-check:checked{background:transparent!important;border-color:transparent!important}
+#checklist .checklist .row-check:checked::after,#checklist-followup .checklist .row-check:checked::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:8px;margin:0;border:solid #2f9b63;border-width:0 2px 2px 0;transform:translate(-50%,-60%) rotate(45deg)}
 </style></head>
 <body><div class="shell"><aside class="side"><div class="brand">PROJECT <b>✳</b> ONBOARDING</div><div class="nav-label">TEAM SPACE</div><nav class="nav"><a href="#overview" class="active"><i>⌂</i>프로젝트 홈</a><a href="#checklist"><i>✓</i>온보딩 체크리스트</a><a href="#team"><i>◉</i>팀 및 담당자</a><a href="#guide"><i>↗</i>시작 안내</a></nav><div class="side-foot">AI 포털 구축 프로젝트<br>프로젝트 팀 온보딩 공간</div></aside>
 <main class="main"><div class="crumb">AI PORTAL PROJECT　›　<span>TEAM ONBOARDING</span></div><header class="heading" id="overview"><div class="welcome-copy"><div class="welcome-row"><div><h1><strong>Welcome to AI Portal</strong></h1><p class="sub"><span class="sub-line"><span id="onboardee-name" class="name-field">송유나</span>님 AI포털 프로젝트에 합류하신 것을 환영합니다.</span><span class="sub-line">지금부터 온보딩을 시작해보세요!</span></p></div></div></div><div class="actions"><button class="btn">팀 안내　↗</button><button class="btn primary icon-button" type="button" aria-label="공유하기" title="공유하기" onclick="window.print()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"></path></svg></button></div></header>
