@@ -21,12 +21,55 @@
 #checklist-followup .checklist th:nth-child(6){text-align:left!important}
 #checklist-followup .checklist th:first-child{white-space:nowrap}
 #checklist-followup .checklist td:nth-child(3){font-weight:650}
+<html lang="ko">
+<head>
+<style>
+#checklist-followup .after-onboarding-empty{height:108px;text-align:center;color:#9299a9;font-size:15px!important}
+#checklist,#checklist-followup{padding:24px 36px!important}
+#checklist-followup .panel-head h2{font-size:24px!important;font-weight:700!important;letter-spacing:-.03em!important;color:#27334f!important}
+#checklist-followup .panel-head p{font-size:15px!important;color:#737f98!important}
+#checklist-followup .item-toggle{font-size:16px!important;font-weight:600!important}
+#checklist-followup .checklist{font-size:14px!important}
+#checklist-followup .status-field{font-weight:500!important}
+#checklist-followup .checklist th{font-size:13px!important;padding:7px 12px!important}
+#checklist-followup .checklist td{font-size:14px!important;padding:14px 12px!important}
+#checklist-followup .checklist small{display:block;font-size:12px!important;line-height:1.45;margin-top:4px;color:#979eae}
+#checklist-followup .save-hint{font-size:13px!important}
+.item-toggle,.subtask-text{white-space:pre-wrap}.subtask-text{flex:1;min-width:0;user-select:text}.is-editing .item-toggle,.is-editing .subtask-text{cursor:text}.subtask-actions{display:none;gap:5px}.is-editing .subtask-actions{display:flex}.subtask-actions button,.undo-checks,.add-check{border:0;border-radius:5px;background:#eef1fa;color:#5d6b8b;padding:3px 6px;cursor:pointer;font-size:11px;line-height:1.3;white-space:nowrap}.undo-checks{display:none;margin:7px 0 0}.is-editing .undo-checks:not([hidden]){display:inline-flex}.subtask-list-actions{display:none;align-items:center;gap:6px;margin-top:8px}.is-editing .subtask-list-actions{display:flex}.add-check{background:#edf5ff;color:#4966a4}
+.is-editing .item-toggle:focus,.is-editing .subtask-text:focus{outline:1px dashed #9eaff0;outline-offset:2px}
+.item-heading-row{display:block}.item-heading-row .item-toggle{display:block;min-width:0}.item-row-actions{display:none;align-items:center;justify-content:flex-end;gap:6px}.is-editing .item-row-actions{display:flex}.item-row-actions{gap:4px}.item-row-actions button{height:28px;min-width:28px;border:1px solid #dce3f4;border-radius:7px;background:#edf1fd;color:#5069b2;font-size:13px;font-weight:700;cursor:pointer}.item-row-actions .remove{min-width:48px;padding:0 8px;border:1px solid #f0c9c6;background:#fff1ef;color:#b83f38;font-size:12px;font-weight:650}.item-row-actions .remove:hover{background:#ffe3df}.checklist td:last-child{width:148px;min-width:148px;vertical-align:top}
+#checklist-followup .checklist th{text-align:center!important}
+#checklist .checklist th:nth-child(4),#checklist .checklist th:nth-child(5){text-align:center!important}
+#checklist-followup .checklist th:nth-child(6){text-align:left!important}
+#checklist-followup .checklist th:first-child{white-space:nowrap}
+#checklist-followup .checklist td:nth-child(3){font-weight:650}
 #checklist-followup .checklist .status-field{font-weight:500!important}
 #checklist{padding:24px 25px}
 #checklist-followup #checklist-copy{padding:24px 25px}
 #checklist-followup #checklist-copy .checklist tbody tr:not(.group-heading) td{background:transparent}
 #checklist-followup #checklist-copy .checklist tbody tr.completed td{background:transparent}
 #checklist-followup #checklist-copy .checklist tbody tr:not(.group-heading):hover{filter:none}
+/* Keep checklist columns inside the page width; headers and long labels may wrap. */
+#checklist .checklist-wrap,#checklist-followup .checklist-wrap{overflow-x:hidden}
+#checklist .checklist,#checklist-followup .checklist{width:100%;min-width:0;table-layout:fixed}
+#checklist .checklist th:first-child,#checklist-followup .checklist th:first-child{white-space:nowrap}
+#checklist .checklist th,#checklist-followup .checklist th{overflow-wrap:anywhere}
+#checklist .checklist td,#checklist-followup .checklist td{min-width:0;overflow-wrap:anywhere}
+#checklist .checklist td:first-child,#checklist-followup .checklist td:first-child{width:48px}
+#checklist .checklist td:nth-child(2),#checklist-followup .checklist td:nth-child(2){width:25%}
+#checklist .checklist td:nth-child(3),#checklist-followup .checklist td:nth-child(3){width:12%}
+#checklist .checklist td:nth-child(4),#checklist-followup .checklist td:nth-child(4){width:13%}
+#checklist .checklist td:nth-child(5),#checklist-followup .checklist td:nth-child(5){width:15%}
+#checklist .checklist td:last-child,#checklist-followup .checklist td:last-child{width:112px;min-width:0}
+#checklist .checklist small,#checklist-followup .checklist small{white-space:normal;overflow-wrap:anywhere}
+#checklist .checklist .field,#checklist-followup .checklist .field{min-width:0;padding-left:2px;padding-right:2px}
+#checklist .checklist .item-row-actions,#checklist-followup .checklist .item-row-actions{flex-wrap:wrap}
+/* Checklist tables fit their sections without horizontal scrolling. */
+#checklist .checklist-wrap,#checklist-followup .checklist-wrap{overflow-x:clip!important;overflow-y:visible!important}
+#checklist .checklist,#checklist-followup .checklist{width:100%!important;min-width:0!important;table-layout:fixed!important}
+#checklist .checklist th:first-child,#checklist-followup .checklist th:first-child{width:60px!important;min-width:60px!important;white-space:nowrap!important;word-break:keep-all!important;text-align:center!important}
+#checklist .checklist td:first-child,#checklist-followup .checklist td:first-child{width:60px!important;min-width:60px!important}
+#checklist .checklist td:last-child,#checklist-followup .checklist td:last-child{width:112px!important;min-width:112px!important}
 </style>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Portal Project | Team Onboarding</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
@@ -99,6 +142,7 @@ async function connectCloud(){if(!cloudReady)return;db=window.supabase.createCli
     copy.querySelector('.panel-head h2').textContent='입사 후 준비 사항';
     copy.querySelector('.panel-head p').textContent='입사 후 진행할 준비 항목을 확인해보아요!';
     copy.querySelector('.save-hint').textContent='항목을 완료하면 진행률에 반영됩니다. 입사 후 필요한 내용을 추가해 관리하세요.';
+    copy.querySelector('.checklist thead th:nth-child(4)').textContent='대상자';
     copy.querySelectorAll('[id]').forEach(node=>node.id='copy-'+node.id);
     const copyTable=copy.querySelector('.checklist');
     copyTable.classList.toggle('is-editing',followupEditing);copyTable.classList.toggle('read-only',!followupEditing);
