@@ -66,6 +66,9 @@
 <html lang="ko">
 <head>
 <style>
+<html lang="ko">
+<head>
+<style>
 #checklist-followup .after-onboarding-empty{height:108px;text-align:center;color:#9299a9;font-size:15px!important}
 #checklist,#checklist-followup{padding:24px 36px!important}
 #checklist-followup .panel-head h2{font-size:24px!important;font-weight:700!important;letter-spacing:-.03em!important;color:#27334f!important}
@@ -105,9 +108,9 @@
 #checklist .checklist small,#checklist-followup .checklist small{white-space:normal;overflow-wrap:anywhere}
 #checklist .checklist .field,#checklist-followup .checklist .field{min-width:0;padding-left:2px;padding-right:2px}
 #checklist .checklist .item-row-actions,#checklist-followup .checklist .item-row-actions{flex-wrap:wrap}
-/* Checklist tables fit their sections without horizontal scrolling. */
-#checklist .checklist-wrap,#checklist-followup .checklist-wrap{overflow-x:clip!important;overflow-y:visible!important}
-#checklist .checklist,#checklist-followup .checklist{width:100%!important;min-width:0!important;table-layout:fixed!important}
+/* Keep long memo content reachable with section-level horizontal scrolling. */
+#checklist .checklist-wrap,#checklist-followup .checklist-wrap{overflow-x:auto!important;overflow-y:hidden!important}
+#checklist .checklist,#checklist-followup .checklist{width:100%!important;min-width:1180px!important;table-layout:fixed!important}
 #checklist .checklist th:first-child,#checklist-followup .checklist th:first-child{width:60px!important;min-width:60px!important;white-space:nowrap!important;word-break:keep-all!important;text-align:center!important}
 #checklist .checklist td:first-child,#checklist-followup .checklist td:first-child{width:60px!important;min-width:60px!important}
 #checklist .checklist th:nth-child(2),#checklist-followup .checklist th:nth-child(2),#checklist .checklist td:nth-child(2),#checklist-followup .checklist td:nth-child(2){width:32%!important}
