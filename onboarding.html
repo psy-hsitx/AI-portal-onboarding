@@ -120,7 +120,7 @@ async function connectCloud(){if(!cloudReady)return;db=window.supabase.createCli
       const index=button.closest('tr')?.dataset.entryIndex;
       const originalRow=source.querySelector(`#checklist-body tr[data-entry-index="${index}"]`);
       const actionClass=['move-up','move-down','remove','delete-check','undo-checks','add-check'].find(name=>button.classList.contains(name));
-      if(actionClass==='delete-check'){const checkIndex=button.closest('.subtask')?.dataset.checkIndex;originalRow?.querySelector(`.subtask[data-check-index=\"${checkIndex}\"] .delete-check`)?.click()}else if(actionClass)originalRow?.querySelector(`.${actionClass}`)?.click();
+      if(actionClass==='delete-check'){const checkIndex=button.closest('.subtask')?.dataset.checkIndex;originalRow?.querySelector(`.subtask[data-check-index=\"${checkIndex}\"] .delete-check`)?.click()}else if(actionClass==='add-check'){const checkIndex=originalRow?.querySelectorAll('.subtask').length||0;originalRow?.querySelector('.add-check')?.click();requestAnimationFrame(()=>{const target=panel.querySelector(`tr[data-entry-index=\"${index}\"] .subtask[data-check-index=\"${checkIndex}\"] .subtask-text`);if(target?.isContentEditable){target.focus();const selection=getSelection(),range=document.createRange();range.selectNodeContents(target);range.collapse(false);selection.removeAllRanges();selection.addRange(range)}})}else if(actionClass)originalRow?.querySelector(`.${actionClass}`)?.click();
     }));
     panel.addEventListener('input',event=>{
       const target=event.target,row=target.closest('tr');if(!row)return;
